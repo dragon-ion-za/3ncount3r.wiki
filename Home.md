@@ -1,0 +1,1 @@
+3ncount3r is a Dungeon/Game Master's tool to assist with planning and running combat encounters for TTRPGs. It is not meant to be a full fledged VTT but instead aims to augment more traditional setups (like how I run my games).
