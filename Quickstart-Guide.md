@@ -7,7 +7,7 @@ The ports can be changed in the docker compose file, and then updated in the var
 # Adding Player Characters
 Player characters can be added to the app by calling the API, default URL would be `localhost:5002/v1/characters`, with the below request payload as an example:
 
-`
+```
 {
     "name": "Joe, The Programmer",
     "size": [
@@ -87,4 +87,4 @@ Player characters can be added to the app by calling the API, default URL would 
     ],
     "inventory": []
 }
-`
+```
