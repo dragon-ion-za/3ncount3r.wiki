@@ -1,3 +1,6 @@
+# Overview
+While the app allows for most of the DM actions required for encounters, setting up parties and player characters will need to be done via the API for now.
+
 # Adding Player Characters
 Player characters can be added to the app by calling the API, default URL would be `localhost:5002/v1/characters`, with the below request payload as an example:
 
