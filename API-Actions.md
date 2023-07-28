@@ -1,8 +1,11 @@
 # Overview
 While the app allows for most of the DM actions required for encounters, setting up parties and player characters will need to be done via the API for now.
 
+The default base URL would be `localhost:5002/`.
+Note, that there isn't any data validation done against characters so you could technically capture anything. This could make your life difficult once the charact3r app is created.
+
 # Adding Player Characters
-Player characters can be added to the app by calling the API, default URL would be `localhost:5002/v1/characters`, with the below request payload as an example:
+Player characters can be added to the app by calling the character endpoint, POST `v1/characters`, with the below request payload as an example:
 
 ```
 {
@@ -83,5 +86,20 @@ Player characters can be added to the app by calling the API, default URL would 
         }
     ],
     "inventory": []
+}
+```
+
+# Adding a Party
+Parties can be created by calling the party endpoint, POST `v1/parties`, with the below payload as an example. Character IDs will be required which can be retrieved from the character list endpoint, GET `v1/characters`.
+
+```
+{
+    "name": "Disaster Party",
+    "characterIds": [
+        "Joe.5419",
+        "Sam.1424",
+        "Otgar.2276",
+        "Thorst.3283"
+    ]
 }
 ```
